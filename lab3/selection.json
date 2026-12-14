@@ -1,0 +1,15 @@
+{
+  "checkpoints": {
+    "GRU": {
+      "epoch": 3,
+      "val_loss": 1.307517409324646,
+      "val_accuracy": 0.3828125
+    },
+    "Transformer": {
+      "epoch": 16,
+      "val_loss": 0.00022785397171295094,
+      "val_accuracy": 1.0
+    }
+  },
+  "winner": "Transformer"
+}
